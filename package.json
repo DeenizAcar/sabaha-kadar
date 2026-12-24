@@ -1,0 +1,1 @@
+{"name":"sabaha-kadar","private":true,"type":"module","scripts":{"film":"node uret.mjs"},"dependencies":{"@fontsource/spectral":"*","esbuild":"*","puppeteer-core":"*","three":"*"}}
